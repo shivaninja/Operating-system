@@ -1,6 +1,6 @@
 # Linux-Like CLI Operating System for x86-64
 
-A hobbyist operating system written in **C** and **X86 assembly** & NASM Assembler for **x86-64** PCs (BIOS boot, 64-bit long mode). It boots from a disk image, loads a kernel from a FAT16 file system, and drops you into a small Linux-style shell where you can run programs from disk.
+A hobbyist operating system written in **C** and **X86 assembly** & NASM assembler for **x86-64** PCs (BIOS boot, 64-bit long mode). It boots from a disk image, loads a kernel from a FAT16 file system, and drops you into a small Linux-style shell where you can run programs from disk.
 
 > The complete source is in `LS.zip` (project folder `9/`). Extract it to browse the code.
 
